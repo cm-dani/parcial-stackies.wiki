@@ -5,7 +5,7 @@ Se plantea como escenario que AgroSurcos S.A. está comprometida con la optimiza
 
 El objetivo de este proyecto es reducir el consumo de agua en un 20% mediante el diseño e implementación de un sistema de control automatizado que utiliza sensores para detectar los niveles de agua tanto en el río frío como en los surcos, junto con actuadores para abrir y cerrar las compuertas de manera eficiente teniendo en cuenta las condiciones del río.
 
-## Definición de Entradas y Salidas
+## Definición de entradas y salidas
 Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra booleana para garantizar que la lógica siga las condiciones dadas:
 
 ### Entradas:
@@ -47,7 +47,7 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Relay interno de temporización (IR2): Controla los temporizadores para gestionar el tiempo de riego.
 
-### Lógica del sistema
+## Lógica del sistema
 
 El diseño se basa en la activación de las compuertas mediante una serie de condiciones lógicas, combinadas con la activación de los sensores y temporizadores. Determinamos que el sistema debe cumplir con que:
 
