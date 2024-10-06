@@ -59,13 +59,35 @@ Por lo cual las salidas lógicas serían:
 
 **Abrir compuertas**
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/6b684e95-4664-40ae-9e69-6dbfcddbecc7" alt="Circuito lógico para 1" width="300"/>
+     <p align="center"><strong>Figura 1. Circuito lógico para A1</strong></p>
+</div>
+
+
+
 **Cerrar compuertas**
 
 **Luz surco 1**
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/6b6c17de-0596-4091-b81f-728e99e6ed9c" alt="Circuito lógico para L1" width="300"/>
+     <p align="center"><strong>Figura 3. Circuito lógico para L1</strong></p>
+</div>
+
 **Luz surco 2**
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/96c6106f-d58a-4fa2-b19f-1bfa9d82237a" alt="Circuito lógico para L2" width="300"/>
+     <p align="center"><strong>Figura 4. Circuito lógico para L2</strong></p>
+</div>
+
 **Luz surco 3**
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/4ccebbd6-01df-43b7-ae96-8cf5336c86fa" alt="Circuito lógico para L3" width="300"/>
+     <p align="center"><strong>Figura 4. Circuito lógico para L3</strong></p>
+</div>
 
 **Luz de encendido**
 
