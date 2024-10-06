@@ -57,3 +57,16 @@ El diseño se basa en la activación de las compuertas mediante una serie de con
 
 Por lo cual las salidas lógicas serían:
 
+##### Abrir compuertas 
+
+##### Cerrar compuertas
+
+##### Luz surco 1
+
+##### Luz surco 2
+
+##### Luz surco 3
+
+##### Luz de encendido
+
+##### Luz de apagado
