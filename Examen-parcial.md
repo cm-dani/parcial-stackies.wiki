@@ -47,7 +47,7 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Relay interno de temporización (IR2): Maneja los temporizadores del sistema, permitiendo que el riego se ejecute durante un tiempo controlado.
 
-## Lógica del sistema
+## Lógica del sistema propuesto
 
 El diseño se basa en la activación de las compuertas mediante una serie de condiciones lógicas, combinadas con la activación de los sensores y temporizadores. Determinamos que el sistema debe cumplir con que:
 
@@ -119,9 +119,6 @@ La variable ON activará un led que indica el estado de encendido del sistema pe
 
 Este led por su parte indica que el sistema está apagado (L5) se activará cuando ON esté desactivado.
 
-
-### Lógica del sistema propuesto
-
 El sistema de riego comienza cuando se presiona el botón de encendido (I1), lo que activa el sistema y permite que las compuertas se preparen para abrirse. Este estado de encendido se mantiene gracias a un latch, lo que significa que el sistema sigue funcionando incluso si el botón de encendido deja de ser presionado, hasta que se pulsa el botón de apagado (P1) y finaliza el proceso. 
 
 Ya con el sistema está encendido, el siguiente paso depende de los sensores que monitorean el nivel de agua en el río Frío (R1) pues si el nivel del río es igual o superior a 80 cm, las compuertas están listas para abrirse, siempre y cuando ninguno de los surcos esté lleno. Aquí entran a colación los sensores de los surcos (S1, S2, S3) que detectan si el nivel de agua en los surcos ha alcanzado los 15 cm ya que si los surcos no estén llenos el agua podrá fluir y las compuertas se mantendrán abiertas.
@@ -140,3 +137,8 @@ Con estas mediciones en mano, calculamos el largo del surco necesario para que e
 
 Ya con base en estas dimensiones reales calculadas, escalamos el diseño para construir la maqueta del sistema. Esta maqueta refleja de manera precisa la proporción entre el volumen de agua y las dimensiones de los surcos, lo que nos permitió simular el funcionamiento del sistema de riego de manera fiel a las condiciones reales.
 
+### Caudalímetro
+
+Realizamos mediciones del tiempo y del flujo de agua en mililitros por minuto para calibrar adecuadamente el temporizador y el contador del sistema. Estas tomas de tiempo nos permitieron determinar la velocidad a la que el agua fluía a través de las compuertas. Con esta información, ajustamos el temporizador para controlar con precisión el tiempo que las compuertas debían permanecer abiertas asegurándonos de que el volumen de agua suministrado no superara los límites establecidos.
+
+El contador, por su parte, fue configurado para acumular el volumen de agua en función de los mililitros medidos por minuto, permitiendo así un control preciso del flujo para que el sistema funcionara con la eficiencia deseada y que se cumpliera con el objetivo de un riego controlado y sin desperdicio de agua.
