@@ -120,7 +120,7 @@ La variable ON activará un led que indica el estado de encendido del sistema pe
 Este led por su parte indica que el sistema está apagado (L5) se activará cuando ON esté desactivado.
 
 
-### Flujo del sistema propuesto
+### Lógica del sistema propuesto
 
 El sistema de riego comienza cuando se presiona el botón de encendido (I1), lo que activa el sistema y permite que las compuertas se preparen para abrirse. Este estado de encendido se mantiene gracias a un latch, lo que significa que el sistema sigue funcionando incluso si el botón de encendido deja de ser presionado, hasta que se pulsa el botón de apagado (P1) y finaliza el proceso. 
 
@@ -131,3 +131,5 @@ El sistema también incluye una serie de leds que funcionan como indicadores vis
 Después en cuanto los sensores detectan que todos los surcos están llenos, el contador C1 se activa disparando el cierre de las compuertas para evitar que el agua siga fluyendo innecesariamente y garantizar el ahorro. No obstante, la búsqueda de la reducción del consumo de agua diario se plante en este sistema con contadores de litros para cada una de las compuertas (C2 y C3), estos controlan la cantidad de agua que ha pasado por las compuertas así si se alcanza el límite preestablecido de agua las compuertas también se cerrarán automáticamente evitando sobrellenado y desperdicio de agua.
 
 El temporizador controla la cantidad de tiempo que las compuertas permanecen abiertas y con este buscamos imitar el funcionamiento de un caudalímetro. Esto permite que el sistema mida de manera aproximada el volumen de agua que fluye, garantizando que el riego sea eficiente y que no se desperdicie agua. El temporizador avanza yse generan pulsos que simulan el flujo de agua, incrementando los contadores correspondientes y permitiendo que las compuertas se cierren una vez que se haya alcanzado el volumen deseado de los 8000 litros. Este proceso se repetirá hasta que se complete o el proceso de riego se detenga manualmente o cuando los sensores detectan que los surcos han alcanzado el nivel necesario de agua.
+
+### 
