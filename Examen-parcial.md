@@ -1,4 +1,4 @@
-<h1 align="center">Integrantes</h1><h2 align="center"> Daniela Cortés Méndez <br> Fergio Andrés González Roa <br> Kareen Alejandra Latorre Martínez</h2>
+<h1 align="center">Integrantes</h1><h2 align="center"> Daniela Cortés Méndez <br> Sergio Andrés González Roa <br> Kareen Alejandra Latorre Martínez</h2>
 
 ## Contexto
 Se plantea como escenario que AgroSurcos S.A. está comprometida con la optimización de su proceso de riego por surcos para enfrentar los desafíos actuales de sequía y políticas de sostenibilidad. Actualmente manejan este proceso completamente manual usando compuertas de exclusa y dependen de la observación y percepción de los niveles de agua por parte de los operarios por lo que se busca mejorar la eficiencia en el uso del agua y reducir el consumo diario en un 20% a través de la automatización del sistema de riego con un controlador lógico programable (PLC) y una interfaz hombre-máquina (HMI) para controlar de manera automática las compuertas, además de monitorear los niveles de agua en los surcos.
@@ -61,6 +61,15 @@ El relay interno IR1 que se utiliza para controlar diferentes secciones del sist
 
 El contador C1 monitorea los sensores de nivel en cada surco, y si todos los surcos están llenos, es decir, si S1, S2, y S3 detectan niveles adecuados de agua, C1 se activará.
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/f1d30050-6485-42b9-96f6-8201197df6b7" alt="Circuito lógico para IR1" width="300"/>
+     <p align="center"><strong>Figura 2. Circuito lógico para IR1</strong></p>
+</div>
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/ae943391-2e77-48ea-947b-d0e4cc8ed799" alt="Circuito lógico para IR1" width="300"/>
+     <p align="center"><strong>Figura 2. Circuito lógico para IR1</strong></p>
+</div>
 
 Por lo cual las salidas lógicas serían:
 
