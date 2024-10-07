@@ -47,6 +47,13 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Relay interno de temporización (IR2): Maneja los temporizadores del sistema, permitiendo que el riego se ejecute durante un tiempo controlado.
 
+Una vez definidas hicimos una tabla para resumirlas y tener clara la funcionalidad de cada una para plantear la lógica del sistema:
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/c1400b7d-e659-472f-88b4-280cbf3785ae" alt="Circuito lógico para 1" width="600"/>
+     <p align="center"><strong>Figura 1. Tabla de variables definidas</strong></p>
+</div>
+
 ## Lógica del sistema propuesto
 
 El diseño se basa en la activación de las compuertas mediante una serie de condiciones lógicas, combinadas con la activación de los sensores y temporizadores. Determinamos que el sistema debe cumplir con que:
@@ -144,11 +151,17 @@ Después en cuanto los sensores detectan que todos los surcos están llenos, el 
 
 El temporizador controla la cantidad de tiempo que las compuertas permanecen abiertas y con este buscamos imitar el funcionamiento de un caudalímetro. Esto permite que el sistema mida de manera aproximada el volumen de agua que fluye, garantizando que el riego sea eficiente y que no se desperdicie agua. El temporizador avanza yse generan pulsos que simulan el flujo de agua, incrementando los contadores correspondientes y permitiendo que las compuertas se cierren una vez que se haya alcanzado el volumen deseado de los 8000 litros. Este proceso se repetirá hasta que se complete o el proceso de riego se detenga manualmente o cuando los sensores detectan que los surcos han alcanzado el nivel necesario de agua.
 
+
+Una vez se tuvo claro el funcionamiento y las expresiones lógicas, se hizo una simulación en proteus antes de pasarlo a ladder para confirmar que retrataba el comportamiento esperado:
+
 ### Diagrama de circuito eléctrico
 <div align="center">
     <img src="https://github.com/user-attachments/assets/d93aa950-4743-4e1c-a0f5-614b67352a6f" alt="Circuito eléctrico" width="700"/>
-     <p align="center"><strong>Figura 12. Circuito eléctrico</strong></p>
+     <p align="center"><strong>Figura 12. Diagrama de circuito eléctrico</strong></p>
 </div>
+
+
+
 
 ### Escala
 
