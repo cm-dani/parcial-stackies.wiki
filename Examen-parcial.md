@@ -144,6 +144,12 @@ Después en cuanto los sensores detectan que todos los surcos están llenos, el 
 
 El temporizador controla la cantidad de tiempo que las compuertas permanecen abiertas y con este buscamos imitar el funcionamiento de un caudalímetro. Esto permite que el sistema mida de manera aproximada el volumen de agua que fluye, garantizando que el riego sea eficiente y que no se desperdicie agua. El temporizador avanza yse generan pulsos que simulan el flujo de agua, incrementando los contadores correspondientes y permitiendo que las compuertas se cierren una vez que se haya alcanzado el volumen deseado de los 8000 litros. Este proceso se repetirá hasta que se complete o el proceso de riego se detenga manualmente o cuando los sensores detectan que los surcos han alcanzado el nivel necesario de agua.
 
+### Diagrama de circuito eléctrico
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/d93aa950-4743-4e1c-a0f5-614b67352a6f" alt="Circuito eléctrico" width="300"/>
+     <p align="center"><strong>Figura 10. Circuito eléctrico</strong></p>
+</div>
+
 ### Escala
 
 Para el diseño del sistema de riego y la construcción de la maqueta, tomamos en cuenta las dimensiones clave del terreno, como la profundidad mínima del surco y el ancho del mismo. Realizamos mediciones precisas para determinar estas dimensiones, que incluyeron tanto la profundidad mínima requerida para asegurar un riego eficiente como el ancho de los surcos medido en pies.
