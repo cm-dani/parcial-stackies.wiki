@@ -63,17 +63,17 @@ El contador C1 monitorea los sensores de nivel en cada surco, y si todos los sur
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/f1d30050-6485-42b9-96f6-8201197df6b7" alt="Circuito lógico para IR1" width="300"/>
-     <p align="center"><strong>Figura 1. Circuito lógico para IR1</strong></p>
+     <p align="center"><strong>Figura 2. Circuito lógico para IR1</strong></p>
 </div>
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/ae943391-2e77-48ea-947b-d0e4cc8ed799" alt="Circuito lógico para IR1" width="300"/>
-     <p align="center"><strong>Figura 2. Circuito lógico para ON</strong></p>
+     <p align="center"><strong>Figura 3. Circuito lógico para ON</strong></p>
 </div>
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/5dec2df1-6562-4bb3-b11a-028fc415046d" alt="Circuito lógico para 1" width="300"/>
-     <p align="center"><strong>Figura 3. Circuito lógico para C1</strong></p>
+     <p align="center"><strong>Figura 4. Circuito lógico para C1</strong></p>
 </div>
 
 Por lo cual las salidas lógicas serían:
@@ -82,7 +82,7 @@ Por lo cual las salidas lógicas serían:
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/cb256d08-57b1-4b21-8325-164e4d3a39ef" alt="Circuito lógico para 1" width="300"/>
-     <p align="center"><strong>Figura 4. Circuito lógico para A1</strong></p>
+     <p align="center"><strong>Figura 5. Circuito lógico para A1</strong></p>
 </div>
 
 
@@ -90,7 +90,7 @@ Por lo cual las salidas lógicas serían:
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/dd74b074-02a6-4252-b3ee-76931a8d219b" alt="Circuito lógico para L2" width="300"/>
-     <p align="center"><strong>Figura 2. Circuito lógico para A2</strong></p>
+     <p align="center"><strong>Figura 6. Circuito lógico para A2</strong></p>
 </div>
 
 Los leds L1-L3 corresponden a los niveles de los surcos se encenderán cuando el sistema esté ON y el nivel de agua en su surco haya alcanzado los 15 cm.
@@ -99,28 +99,28 @@ Los leds L1-L3 corresponden a los niveles de los surcos se encenderán cuando el
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/6c893ef0-5e2c-4a50-bf13-ee181c09a4c3" alt="Circuito lógico para L1" width="300"/>
-     <p align="center"><strong>Figura 5. Circuito lógico para L1</strong></p>
+     <p align="center"><strong>Figura 7. Circuito lógico para L1</strong></p>
 </div>
 
 **Luz surco 2**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/b232614a-1ac5-448c-ba67-39c637498ace" alt="Circuito lógico para L2" width="300"/>
-     <p align="center"><strong>Figura 6. Circuito lógico para L2</strong></p>
+     <p align="center"><strong>Figura 8. Circuito lógico para L2</strong></p>
 </div>
 
 **Luz surco 3**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/1d4e5f30-6a4d-41af-947f-26c35189bc77" alt="Circuito lógico para L3" width="300"/>
-     <p align="center"><strong>Figura 7. Circuito lógico para L3</strong></p>
+     <p align="center"><strong>Figura 9. Circuito lógico para L3</strong></p>
 </div>
 
 **Luz de encendido**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/be425826-560e-45ff-b047-42fa7ae78bde" alt="Circuito lógico para L4" width="300"/>
-     <p align="center"><strong>Figura 8. Circuito lógico para L4</strong></p>
+     <p align="center"><strong>Figura 10. Circuito lógico para L4</strong></p>
 </div>
 
 La variable ON activará un led que indica el estado de encendido del sistema permitiendo al usuario saber que el sistema está activo.
@@ -129,7 +129,7 @@ La variable ON activará un led que indica el estado de encendido del sistema pe
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/5caf88be-f328-4cbd-ada7-37f4575d1efb" alt="Circuito lógico para L5" width="300"/>
-     <p align="center"><strong>Figura 8. Circuito lógico para L5</strong></p>
+     <p align="center"><strong>Figura 11. Circuito lógico para L5</strong></p>
 </div>
 
 Este led por su parte indica que el sistema está apagado (L5) se activará cuando ON esté desactivado.
@@ -146,8 +146,8 @@ El temporizador controla la cantidad de tiempo que las compuertas permanecen abi
 
 ### Diagrama de circuito eléctrico
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/d93aa950-4743-4e1c-a0f5-614b67352a6f" alt="Circuito eléctrico" width="300"/>
-     <p align="center"><strong>Figura 10. Circuito eléctrico</strong></p>
+    <img src="https://github.com/user-attachments/assets/d93aa950-4743-4e1c-a0f5-614b67352a6f" alt="Circuito eléctrico" width="700"/>
+     <p align="center"><strong>Figura 12. Circuito eléctrico</strong></p>
 </div>
 
 ### Escala
