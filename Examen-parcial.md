@@ -198,9 +198,8 @@ El contador, por su parte, fue configurado para acumular el volumen de agua en f
 Tras esto se implementó el OpenPLC con el diagrama ladder y la lógica que se expuso anteriormente:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
-    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
-    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
+    <img src="https://github.com/user-attachments/assets/6eb149b3-cf5e-4fb5-a788-df40d7bc68ef" alt="Ubicaciones y variables de openPLC" width="700"/>
+    <img src="https://github.com/user-attachments/assets/64803b6d-5f1a-4384-ad40-159298a1b027" alt="Diagrama ladder" width="700"/>
     <p align="center"><strong>Figura 13. Diagrama ladder en OpenPLC</strong></p>
 </div>
 
