@@ -154,14 +154,23 @@ El temporizador controla la cantidad de tiempo que las compuertas permanecen abi
 
 Una vez se tuvo claro el funcionamiento y las expresiones lógicas, se hizo una simulación en proteus antes de pasarlo a ladder para confirmar que retrataba el comportamiento esperado:
 
-### Diagrama de circuito eléctrico
+## Diagrama de circuito eléctrico
 <div align="center">
     <img src="https://github.com/user-attachments/assets/d93aa950-4743-4e1c-a0f5-614b67352a6f" alt="Circuito eléctrico" width="700"/>
      <p align="center"><strong>Figura 12. Diagrama de circuito eléctrico</strong></p>
 </div>
 
+Después de confirmar que retrataba el comportamiento de la situación esperada tras la automatización se realizó la conversión de este diagrama al circuito Ladder.Teniendo en cuenta que las entradas definidas anteriormente son representadas mediante contactos y las salidas como bobinas, así como también que los elementos que utilizan la lógica AND se conectan en serie y los de lógica OR se organizan en paralelo. 
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/d4360045-a183-460d-9aa9-91d6b02953f2" alt="Circuito eléctrico" width="700"/>
+    <img src="https://github.com/user-attachments/assets/7f82e05d-137d-4341-bcec-28d63000f574" alt="Circuito eléctrico" width="700"/>
+    <img src="https://github.com/user-attachments/assets/09b1dcda-3d25-4749-9348-1b060ed712ff" alt="Circuito eléctrico" width="700"/>
+    <p align="center"><strong>Figura 13. Diagrama ladder</strong></p>
+</div>
 
 
+## Prototipo
 
 ### Escala
 
@@ -177,7 +186,7 @@ Realizamos mediciones del tiempo y del flujo de agua en mililitros por minuto pa
 
 El contador, por su parte, fue configurado para acumular el volumen de agua en función de los mililitros medidos por minuto, permitiendo así un control preciso del flujo para que el sistema funcionara con la eficiencia deseada y que se cumpliera con el objetivo de un riego controlado y sin desperdicio de agua.
 
-
+### 
 
 ## Actas de reunión
 
