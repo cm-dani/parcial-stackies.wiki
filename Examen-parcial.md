@@ -43,7 +43,7 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Luz apagado (L5): Indica que el proceso de riego está inactivo.
 
-* Relay interno de on/off (IR1): Controla el estado del sistema (encendido o apagado).
+* Relay interno de on/off (ON): Controla el estado del sistema (encendido o apagado).
 
 * Relay interno de temporización (IR2): Controla los temporizadores para gestionar el tiempo de riego.
 
@@ -54,6 +54,13 @@ El diseño se basa en la activación de las compuertas mediante una serie de con
 * La apertura de las compuertas ocurre solo si el nivel de agua en el río frío (R1) es suficiente y el proceso se inicia con el botón de encendido (I1). 
 * Los sensores en cada surco (S1, S2, S3) determinan si el nivel de agua en los surcos ha alcanzado los 15 cm, y en ese momento las compuertas se cierran automáticamente. 
 * El sistema está equipado con luces indicadoras (L1, L2, L3) para mostrar el estado de cada surco y una interfaz visual en la HMI para el monitoreo en tiempo real.
+
+Primero utilizamos un latch para almacenar el estado de encendido (ON) o apagado (OFF). Esto se controla a través del botón de encendido I1 y el botón de apagado P1, nuestra variable ON se mantiene activa hasta que se presiona el botón de apagado y su estado es crucial para el control del sistema.
+
+El relay interno IR1 que se utiliza para controlar diferentes secciones del sistema. Empleamos contactos negados en combinación con este relay para gestionar las condiciones iniciales de llenado de los surcos, si IR1 está activo y se cumplen las condiciones, se enciende la variable ON.
+
+El contador C1 monitorea los sensores de nivel en cada surco, y si todos los surcos están llenos, es decir, si S1, S2, y S3 detectan niveles adecuados de agua, C1 se activará.
+
 
 Por lo cual las salidas lógicas serían:
 
@@ -67,8 +74,8 @@ Por lo cual las salidas lógicas serían:
 **Cerrar compuertas**
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/dd74b074-02a6-4252-b3ee-76931a8d219b" alt="Circuito lógico para 1" width="300"/>
-     <p align="center"><strong>Figura 2. Circuito lógico para A1</strong></p>
+    <img src="https://github.com/user-attachments/assets/dd74b074-02a6-4252-b3ee-76931a8d219b" alt="Circuito lógico para L2" width="300"/>
+     <p align="center"><strong>Figura 2. Circuito lógico para A2</strong></p>
 </div>
 
 **Luz surco 1**
@@ -99,6 +106,7 @@ Por lo cual las salidas lógicas serían:
      <p align="center"><strong>Figura 7. Circuito lógico para L4</strong></p>
 </div>
 
+La variable ON activará un led que indica el estado de encendido del sistema permitiendo al usuario saber que el sistema está activo.
 
 **Luz de apagado**
 
@@ -106,4 +114,6 @@ Por lo cual las salidas lógicas serían:
     <img src="https://github.com/user-attachments/assets/5caf88be-f328-4cbd-ada7-37f4575d1efb" alt="Circuito lógico para L5" width="300"/>
      <p align="center"><strong>Figura 8. Circuito lógico para L5</strong></p>
 </div>
+
+Este led por su parte indica que el sistema está apagado (L5) se activará cuando ON esté desactivado.
 
