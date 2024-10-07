@@ -43,10 +43,6 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Luz de apagado (L5): Indica que el sistema de riego está inactivo y que las compuertas están cerradas.
 
-* Relay interno de encendido/apagado (ON): Controla el estado del sistema, activando o desactivando el riego según corresponda.
-
-* Relay interno de temporización (IR1): Guara el estado de si está prendido o apagado el sistema.
-
 Una vez definidas hicimos una tabla para resumirlas y tener clara la funcionalidad de cada una para plantear la lógica del sistema:
 
 <div align="center">
