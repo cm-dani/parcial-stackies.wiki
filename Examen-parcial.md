@@ -45,12 +45,12 @@ Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra
 
 * Relay interno de encendido/apagado (ON): Controla el estado del sistema, activando o desactivando el riego según corresponda.
 
-* Relay interno de temporización (IR2): Maneja los temporizadores del sistema, permitiendo que el riego se ejecute durante un tiempo controlado.
+* Relay interno de temporización (IR1): Guara el estado de si está prendido o apagado el sistema.
 
 Una vez definidas hicimos una tabla para resumirlas y tener clara la funcionalidad de cada una para plantear la lógica del sistema:
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/c1400b7d-e659-472f-88b4-280cbf3785ae" alt="Circuito lógico para 1" width="600"/>
+    <img src="https://github.com/user-attachments/assets/d92956e1-810c-4f42-926b-6502c91e0ed2" alt="Circuito lógico para 1" width="600"/>
      <p align="center"><strong>Figura 1. Tabla de variables definidas</strong></p>
 </div>
 
