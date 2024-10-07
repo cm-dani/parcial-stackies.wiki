@@ -200,7 +200,7 @@ Tras esto se implementó el OpenPLC con el diagrama ladder y la lógica que se e
 <div align="center">
     <img src="https://github.com/user-attachments/assets/6eb149b3-cf5e-4fb5-a788-df40d7bc68ef" alt="Ubicaciones y variables de openPLC" width="700"/>
     <img src="https://github.com/user-attachments/assets/64803b6d-5f1a-4384-ad40-159298a1b027" alt="Diagrama ladder" width="700"/>
-    <p align="center"><strong>Figura 13. Diagrama ladder en OpenPLC</strong></p>
+    <p align="center"><strong>Figura 14. Diagrama ladder en OpenPLC</strong></p>
 </div>
 
 ### Implementación del HMI en Codesys
@@ -223,6 +223,10 @@ En el panel de indicadores el usuario puede visualizar claramente el estado de l
 
 Para llevar el control del consumo de agua, se implementó un contador de litros. En el diagrama ladder se agregó una variable llamada counterB, que almacena el valor acumulado del contador. Además, se creó un objeto de tipo TextList que se configuró para asociar los valores del contador a la cantidad de litros gastados, facilitando así el monitoreo del consumo de agua.
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/e4818901-ec94-4475-998e-cbf2266f9fb9" alt="Circuito eléctrico" width="700"/>
+     <p align="center"><strong>Figura 15. Implementación HMI en Codesys</strong></p>
+</div>
 
 ## Actas de reunión
 
