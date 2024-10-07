@@ -226,6 +226,8 @@ Para llevar el control del consumo de agua, se implementó un contador de litros
 
 ## Actas de reunión
 
+![image](https://github.com/user-attachments/assets/a855eb00-62e0-4eee-9247-147c449cc380)
+![image](https://github.com/user-attachments/assets/4671186a-cc2d-4acb-bde6-c15592094e67)
 
 
 
