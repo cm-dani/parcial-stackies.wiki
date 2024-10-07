@@ -61,34 +61,49 @@ Por lo cual las salidas lógicas serían:
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/6b684e95-4664-40ae-9e69-6dbfcddbecc7" alt="Circuito lógico para 1" width="300"/>
-     <p align="center"><strong>Figura 1. Circuito lógico para A1</strong></p>
+     <p align="center"><strong>Figura 2. Circuito lógico para A1</strong></p>
 </div>
 
-
-
 **Cerrar compuertas**
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/96667a03-efe0-49c4-928c-44be85374065" alt="Circuito lógico para 1" width="300"/>
+     <p align="center"><strong>Figura 2. Circuito lógico para A1</strong></p>
+</div>
 
 **Luz surco 1**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/6b6c17de-0596-4091-b81f-728e99e6ed9c" alt="Circuito lógico para L1" width="300"/>
-     <p align="center"><strong>Figura 3. Circuito lógico para L1</strong></p>
+     <p align="center"><strong>Figura 4. Circuito lógico para L1</strong></p>
 </div>
 
 **Luz surco 2**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/96c6106f-d58a-4fa2-b19f-1bfa9d82237a" alt="Circuito lógico para L2" width="300"/>
-     <p align="center"><strong>Figura 4. Circuito lógico para L2</strong></p>
+     <p align="center"><strong>Figura 5. Circuito lógico para L2</strong></p>
 </div>
 
 **Luz surco 3**
 
 <div align="center">
     <img src="https://github.com/user-attachments/assets/4ccebbd6-01df-43b7-ae96-8cf5336c86fa" alt="Circuito lógico para L3" width="300"/>
-     <p align="center"><strong>Figura 4. Circuito lógico para L3</strong></p>
+     <p align="center"><strong>Figura 6. Circuito lógico para L3</strong></p>
 </div>
 
 **Luz de encendido**
 
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/c100941b-1a6d-4324-8c79-94fd38861403" alt="Circuito lógico para L4" width="300"/>
+     <p align="center"><strong>Figura 7. Circuito lógico para L4</strong></p>
+</div>
+
+
 **Luz de apagado**
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/d7534c71-f51f-4701-acf7-23ebc1466890" alt="Circuito lógico para L5" width="300"/>
+     <p align="center"><strong>Figura 8. Circuito lógico para L5</strong></p>
+</div>
+
