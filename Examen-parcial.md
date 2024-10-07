@@ -9,43 +9,43 @@ El objetivo de este proyecto es reducir el consumo de agua en un 20% mediante el
 Para comenzar definimos un conjunto de entradas y salidas, y utilizamos álgebra booleana para garantizar que la lógica siga las condiciones dadas:
 
 ### Entradas:
-* Botón encendido (I1): Inicia el proceso de riego.
+* Botón de encendido (I1): Activa el proceso de riego, permitiendo que las compuertas se abran y el sistema funcione.
 
-* Botón apagado (P1): Finaliza el proceso de riego.
+* Botón de apagado (P1): Desactiva el proceso de riego, cerrando las compuertas y deteniendo el flujo de agua.
 
-* Sensor río frío (R1): Detecta si el nivel de agua en el Río Frío es mayor o igual a 80 cm para permitir la apertura de las compuertas.
+* Sensor de nivel en el río Frío (R1): Verifica si el nivel de agua en el Río Frío es igual o superior a 80 cm, una condición necesaria para abrir las compuertas.
 
-* Sensor surco 1 (S1): Detecta si el nivel de agua en el surco 1 ha alcanzado 15 cm.
+* Sensor de nivel del surco 1 (S1): Detecta cuando el nivel de agua en el surco 1 alcanza los 15 cm, indicando que está lleno.
 
-* Sensor surco 2 (S2): Detecta si el nivel de agua en el surco 2 ha alcanzado 15 cm.
+* Sensor de nivel del surco 2 (S2): Detecta cuando el nivel de agua en el surco 2 alcanza los 15 cm, señalando que ha alcanzado el nivel adecuado.
 
-* Sensor surco 3 (S3): Detecta si el nivel de agua en el surco 3 ha alcanzado 15 cm.
+* Sensor de nivel del surco 3 (S3): Detecta cuando el nivel de agua en el surco 3 ha llegado a los 15 cm, lo que indica que está lleno.
 
-* Contador sensores (C1): Lleva el control de los sensores activados.
+* Contador de sensores (C1): Lleva el control de cuántos sensores de nivel están activados, señalando que todos los surcos están llenos.
 
-* Contador litros puerta 1 (C2): Cuenta la cantidad de agua que ha pasado por la compuerta 1.
+* Contador de litros de la compuerta 1 (C2): Registra la cantidad de agua que ha pasado por la compuerta 1 durante el proceso de riego.
 
-* Contador litros puerta 2 (C3): Cuenta la cantidad de agua que ha pasado por la compuerta 2.
+* Contador de litros de la compuerta 2 (C3): Registra la cantidad de agua que ha pasado por la compuerta 2, asegurando que no se exceda el límite.
 
-### Salidas:
+### Salidas: 
 
-* Abrir compuertas (A1): Activa el mecanismo para abrir las compuertas y permitir el flujo de agua.
+* Apertura de compuertas (A1): Activa el mecanismo que permite la apertura de las compuertas, iniciando el flujo de agua.
 
-* Cerrar compuertas (A2): Activa el mecanismo para cerrar las compuertas y detener el flujo de agua.
+* Cierre de compuertas (A2): Activa el mecanismo que cierra las compuertas, deteniendo el paso de agua una vez cumplidas las condiciones de riego.
 
-* Luz surco 1 (L1): Indica que el surco 1 ha alcanzado el nivel adecuado de agua.
+* Indicador de nivel en el surco 1 (L1): Enciende una luz cuando el surco 1 ha alcanzado el nivel adecuado de agua.
 
-* Luz surco 2 (L2): Indica que el surco 2 ha alcanzado el nivel adecuado de agua.
+* Indicador de nivel en el surco 2 (L2): Enciende una luz que señala que el surco 2 ha alcanzado el nivel adecuado de agua.
 
-* Luz surco 3 (L3): Indica que el surco 3 ha alcanzado el nivel adecuado de agua.
+* Indicador de nivel en el surco 3 (L3): Enciende una luz cuando el surco 3 ha alcanzado el nivel de agua necesario.
 
-* Luz encendido (L4): Indica que el proceso de riego está activo.
+* Luz de encendido (L4): Indica que el sistema de riego está activo, proporcionando una señal visual de que el proceso está en marcha.
 
-* Luz apagado (L5): Indica que el proceso de riego está inactivo.
+* Luz de apagado (L5): Indica que el sistema de riego está inactivo y que las compuertas están cerradas.
 
-* Relay interno de on/off (ON): Controla el estado del sistema (encendido o apagado).
+* Relay interno de encendido/apagado (ON): Controla el estado del sistema, activando o desactivando el riego según corresponda.
 
-* Relay interno de temporización (IR2): Controla los temporizadores para gestionar el tiempo de riego.
+* Relay interno de temporización (IR2): Maneja los temporizadores del sistema, permitiendo que el riego se ejecute durante un tiempo controlado.
 
 ## Lógica del sistema
 
@@ -77,6 +77,8 @@ Por lo cual las salidas lógicas serían:
     <img src="https://github.com/user-attachments/assets/dd74b074-02a6-4252-b3ee-76931a8d219b" alt="Circuito lógico para L2" width="300"/>
      <p align="center"><strong>Figura 2. Circuito lógico para A2</strong></p>
 </div>
+
+Los leds L1-L3 corresponden a los niveles de los surcos se encenderán cuando el sistema esté ON y el nivel de agua en su surco haya alcanzado los 15 cm.
 
 **Luz surco 1**
 
