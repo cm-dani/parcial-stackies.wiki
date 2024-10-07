@@ -132,4 +132,11 @@ Después en cuanto los sensores detectan que todos los surcos están llenos, el 
 
 El temporizador controla la cantidad de tiempo que las compuertas permanecen abiertas y con este buscamos imitar el funcionamiento de un caudalímetro. Esto permite que el sistema mida de manera aproximada el volumen de agua que fluye, garantizando que el riego sea eficiente y que no se desperdicie agua. El temporizador avanza yse generan pulsos que simulan el flujo de agua, incrementando los contadores correspondientes y permitiendo que las compuertas se cierren una vez que se haya alcanzado el volumen deseado de los 8000 litros. Este proceso se repetirá hasta que se complete o el proceso de riego se detenga manualmente o cuando los sensores detectan que los surcos han alcanzado el nivel necesario de agua.
 
-### 
+### Escala
+
+Para el diseño del sistema de riego y la construcción de la maqueta, tomamos en cuenta las dimensiones clave del terreno, como la profundidad mínima del surco y el ancho del mismo. Realizamos mediciones precisas para determinar estas dimensiones, que incluyeron tanto la profundidad mínima requerida para asegurar un riego eficiente como el ancho de los surcos medido en pies.
+
+Con estas mediciones en mano, calculamos el largo del surco necesario para que el volumen total de agua almacenado en cada surco no superara los 8000 litros. Esta relación entre el volumen y las dimensiones del surco fue esencial para el diseño del sistema automatizado, ya que nos permitió determinar cuánto tiempo debían permanecer abiertas las compuertas para alcanzar este volumen máximo sin excederlo.
+
+Ya con base en estas dimensiones reales calculadas, escalamos el diseño para construir la maqueta del sistema. Esta maqueta refleja de manera precisa la proporción entre el volumen de agua y las dimensiones de los surcos, lo que nos permitió simular el funcionamiento del sistema de riego de manera fiel a las condiciones reales.
+
