@@ -166,13 +166,21 @@ Después de confirmar que retrataba el comportamiento de la situación esperada 
     <img src="https://github.com/user-attachments/assets/d4360045-a183-460d-9aa9-91d6b02953f2" alt="Circuito eléctrico" width="700"/>
     <img src="https://github.com/user-attachments/assets/7f82e05d-137d-4341-bcec-28d63000f574" alt="Circuito eléctrico" width="700"/>
     <img src="https://github.com/user-attachments/assets/09b1dcda-3d25-4749-9348-1b060ed712ff" alt="Circuito eléctrico" width="700"/>
-    <p align="center"><strong>Figura 13. Diagrama ladder</strong></p>
+    <p align="center"><strong>Figura 13. Diagrama ladder en CodeSys</strong></p>
 </div>
 
 
 ## Prototipo
 
-### Escala
+Para comenzar a implementar nuestra solución en la vida real lo primero que se hizo fue conseguir materiales para el prorotipado rápido como:
+* Arduino Mega
+* 4 sensores de nivel (1 para el río y 3 para los surcos)
+* 2 bombas de agua
+* 2 mangueras para las bombas
+
+Luego se definieron dos aspectos importantes para el correcto funcionamiento y visualización como
+
+**Escala**
 
 Para el diseño del sistema de riego y la construcción de la maqueta, tomamos en cuenta las dimensiones clave del terreno, como la profundidad mínima del surco y el ancho del mismo. Realizamos mediciones precisas para determinar estas dimensiones, que incluyeron tanto la profundidad mínima requerida para asegurar un riego eficiente como el ancho de los surcos medido en pies.
 
@@ -180,13 +188,26 @@ Con estas mediciones en mano, calculamos el largo del surco necesario para que e
 
 Ya con base en estas dimensiones reales calculadas, escalamos el diseño para construir la maqueta del sistema. Esta maqueta refleja de manera precisa la proporción entre el volumen de agua y las dimensiones de los surcos, lo que nos permitió simular el funcionamiento del sistema de riego de manera fiel a las condiciones reales.
 
-### Caudalímetro
+**Caudalímetro**
 
 Realizamos mediciones del tiempo y del flujo de agua en mililitros por minuto para calibrar adecuadamente el temporizador y el contador del sistema. Estas tomas de tiempo nos permitieron determinar la velocidad a la que el agua fluía a través de las compuertas. Con esta información, ajustamos el temporizador para controlar con precisión el tiempo que las compuertas debían permanecer abiertas asegurándonos de que el volumen de agua suministrado no superara los límites establecidos.
 
 El contador, por su parte, fue configurado para acumular el volumen de agua en función de los mililitros medidos por minuto, permitiendo así un control preciso del flujo para que el sistema funcionara con la eficiencia deseada y que se cumpliera con el objetivo de un riego controlado y sin desperdicio de agua.
 
-### 
+### OpenPLC
+Tras esto se implementó el OpenPLC con el diagrama ladder y la lógica que se expuso anteriormente:
+
+<div align="center">
+    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
+    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
+    <img src="https://github.com/user-attachments/assets/" alt="Circuito eléctrico" width="700"/>
+    <p align="center"><strong>Figura 13. Diagrama ladder en OpenPLC</strong></p>
+</div>
+
+### HMI
+
+
+
 
 ## Actas de reunión
 
